@@ -1,6 +1,6 @@
 # 🏭 Sistema Industriale di Smistamento e Lavorazione Multilinee PLC
 
-Questo repository contiene un progetto universitario di automazione industriale sviluppato per l'esame di **Autorino Luigi e Apicella Francesco** presso l'**Università degli Studi di Salerno**. Il sistema integra la logica di controllo sviluppata in ambiente **Siemens TIA Portal** con una simulazione tridimensionale interattiva in **Factory I/O**, offrendo un quadro completo del ciclo di vita dello sviluppo software per PLC.
+Questo repository contiene un progetto universitario di automazione industriale sviluppato da **Autorino Luigi e Apicella Francesco** presso l'**Università degli Studi di Salerno**. Il sistema integra la logica di controllo sviluppata in ambiente **Siemens TIA Portal** con una simulazione tridimensionale interattiva in **Factory I/O**, offrendo un quadro completo del ciclo di vita dello sviluppo software per PLC.
 
 ---
 
