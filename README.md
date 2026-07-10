@@ -20,19 +20,31 @@ Il progetto sfrutta la combinazione dei principali standard industriali per l'au
 
 ## ⚙️ Descrizione del Processo Industriale
 
-L'impianto è ingegnerizzato per gestire un flusso continuo di colli e smistarli dinamicamente in base alla proprietà cromatica identificata (**Verde**, **Blu**, **Grigio**). Il ciclo operativo si articola nelle seguenti macro-fasi:
+L'impianto è ingegnerizzato per gestire un flusso continuo di colli e smistarli dinamicamente in base alla proprietà cromatica identificata (**Verde**, **Blu**, **Grigio**). 
+
+<img width="1600" height="859" alt="image" src="https://github.com/user-attachments/assets/b6b536a5-a154-4dba-a538-a3e0a8a8a11c" />
+
+Il ciclo operativo si articola nelle seguenti macro-fasi:
 
 ### 1️⃣ Identificazione e Direzionamento
 I pacchi transitano sul nastro di alimentazione primario dove un **sensore ottico di colore** legge la proprietà cromatica del pezzo. Successivamente, il pezzo raggiunge una **pedana rotante** controllata da fotocellule di presenza, che orienta e instrada il collo su una delle 3 linee dedicate in base al colore rilevato.
 
+<img width="1222" height="1180" alt="image" src="https://github.com/user-attachments/assets/3f83c043-c022-457d-8a11-1bb59a62ddaf" />
+
 ### 2️⃣ Lavorazione Robotizzata Multilinee
 Ognuna delle tre linee indipendenti è equipaggiata con un **manipolatore a 3 assi (Robot cartesiano)**. Quando il pezzo si posiziona nella stazione di lavorazione, il robot si attiva per simulare un ciclo di lavorazione meccanica sul pezzo specifico.
+
+<img width="1600" height="947" alt="image" src="https://github.com/user-attachments/assets/14c4b727-a9eb-4115-a6bd-515a677af558" />
 
 ### 3️⃣ Convergenza e Gestione delle Priorità
 Le tre linee di lavorazione convergono verso una singola stazione di scarico comune. Un **quarto robot a 3 assi** presidia la zona di giunzione: il PLC gestisce l'alternanza di prelievo dai tre canali applicando una logica di priorità interna basata sul colore dei pezzi in attesa, prevenendo collisioni fisiche sui nastri e ottimizzando il throughput.
 
+<img width="1432" height="1046" alt="image" src="https://github.com/user-attachments/assets/f10f21d7-237d-4b4c-9b77-acbcab655f03" />
+
 ### 4️⃣ Separazione Finale e Stoccaggio
 L'ultimo nastro comune trasporta i colli lavorati verso la sezione di scarico finale. Qui sono installati **3 pusher pneumatici (spingitori)** che, interfacciati con i sensori di tracciamento, spingono selettivamente l'oggetto sullo scivolo corrispondente al proprio colore, depositandolo nel rispettivo cassone di stoccaggio finale (simulando lo smistamento riuscito).
+
+<img width="1600" height="845" alt="image" src="https://github.com/user-attachments/assets/031a054d-f212-4109-8fdb-a4e7ac5b6372" />
 
 ---
 
